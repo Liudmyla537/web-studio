@@ -380,8 +380,14 @@ p {
   padding-bottom: 72px;
   background-image: linear-gradient(rgba(46, 47, 66, 0.7),
       rgba(46, 47, 66, 0.7)),
-    url(../images/hero/hero-image-mob.jpg),
-    url(../images/hero/hero-image-mob@2x.jpg);
+    url(../images/hero/hero-image-mob.jpg);
+}
+
+@media screen and (max-width: 767px) and (min-resolution: 2dppx) {
+  .business {
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)), url(../images/hero/hero-image-mob@2x.jpg);
+  }
 }
 
 .container-business {
@@ -436,8 +442,7 @@ button:focus {
     padding-bottom: 112px;
     background-image: linear-gradient(rgba(46, 47, 66, 0.7),
         rgba(46, 47, 66, 0.7)),
-      url(../images/hero/hero-image-tab.jpg),
-      url(../images/hero/hero-image-tab@2x.jpg);
+      url(../images/hero/hero-image-tab.jpg);
     margin: 0 auto;
     background-repeat: no-repeat;
     background-position: center center;
@@ -461,20 +466,26 @@ button:focus {
   }
 }
 
+@media screen and (min-width: 768px) and (min-resolution: 2dppx) {
+  .business {
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)), url(../images/hero/hero-image-tab@2x.jpg);
+  }
+}
+
 /* #endregion Tab */
 
 /* #region Desck */
 
 @media screen and (min-width: 1158px) {
   .business {
-    max-width: 1440px;
+    width: 100%;
     height: 600px;
     padding-top: 188px;
     padding-bottom: 188px;
     background-image: linear-gradient(rgba(46, 47, 66, 0.7),
         rgba(46, 47, 66, 0.7)),
-      url(../images/hero/hero-image-desk.jpg),
-      url(../images/hero/hero-image-desk@2x.jpg);
+      url(../images/hero/hero-image-desk.jpg);
   }
 
   .container-business {
@@ -487,6 +498,13 @@ button:focus {
 
   .button-business {
     margin: 48px auto;
+  }
+}
+
+@media screen and (min-width: 1158px) and (min-resolution: 2dppx) {
+  .business {
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)), url(../images/hero/hero-image-desk@2x.jpg);
   }
 }
 
